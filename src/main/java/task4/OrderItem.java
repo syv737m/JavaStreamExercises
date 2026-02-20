@@ -1,4 +1,18 @@
 package task4;
 
 public class OrderItem {
+    private String productName;
+    private String category;
+    private int quantity;
+    private double price;
+
+    public OrderItem(String productName, String category, int quantity, double price) {
+        this.productName = productName;
+        this.category = category;
+        this.quantity = quantity;
+        this.price = price;
+    }
+
+    public String getProductName() { return productName; }
+    public String getCategory() { return category; }
 }
