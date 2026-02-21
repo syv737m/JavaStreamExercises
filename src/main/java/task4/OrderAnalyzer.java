@@ -60,7 +60,7 @@ public class OrderAnalyzer {
                                 map -> map.entrySet().stream()
                                         .map(e -> new ProductStats(e.getKey(), e.getValue()))
                                         .sorted(Comparator.comparingLong(ProductStats::getOrderCount).reversed())
-                                        .limit(3) // 4. Top 3 najpopularniejsze
+                                        .limit(3)
                                         .collect(Collectors.toList())
                         )
                 ));
